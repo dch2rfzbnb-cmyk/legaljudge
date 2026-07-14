@@ -1,0 +1,10 @@
+node_modules/
+.git/
+data/raw/
+data/processed/
+frontend/dist/
+__pycache__/
+*.pyc
+.venv/
+htmlcov/
+*.log

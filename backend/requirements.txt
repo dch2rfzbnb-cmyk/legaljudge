@@ -1,0 +1,52 @@
+# Web
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.12
+httpx==0.27.2
+
+# DB
+asyncpg==0.29.0
+pgvector==0.3.2
+clickhouse-connect==0.7.19
+
+# Cache
+redis[asyncio]==5.0.8
+
+# LLM
+anthropic==0.34.2
+
+# PDF / DOCX
+pdfplumber==0.11.4
+pymupdf==1.24.10
+python-docx==1.1.2
+
+# ML / Embeddings
+sentence-transformers==3.1.1
+torch==2.4.1
+transformers==4.44.2
+
+# Chunking
+langchain-text-splitters==0.3.0
+
+# Orchestration
+temporalio==1.7.1
+
+# S3
+aioboto3==13.1.1
+
+# Kafka
+aiokafka==0.11.0
+
+# Config
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# Testing
+pytest==8.3.3
+pytest-asyncio==0.24.0
+pytest-mock==3.14.0
+respx==0.21.1
+
+# Linting
+ruff==0.6.9
+mypy==1.11.2
